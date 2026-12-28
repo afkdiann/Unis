@@ -14,7 +14,7 @@ Test(say, test_say_no_arg, .init=redirect_output){
 }
 
 Test(say, test_say_one_arg, .init=redirect_output){
-    char *args[1] = {"hello"};
+    char *args[] = {"./say", "hello"};
 
     say(2, args);
     fflush(stdout);
@@ -22,7 +22,7 @@ Test(say, test_say_one_arg, .init=redirect_output){
 }
 
 Test(say, test_say_two_args, .init=redirect_output){
-    char *args[2] = {"hello", "world!"};
+    char *args[] = {"./say", "hello", "world!"};
 
     say(3, args);
     fflush(stdout);
